@@ -1,5 +1,5 @@
 ---
-- hosts: 192.168.2.10
+- hosts: my_servers
   become: true
   tasks:
     - name: Print OS info
